@@ -1,0 +1,21 @@
+# Definições locais: têm chaves de API, utilizador e palavra-passe em texto simples
+definicoes.json
+
+# Registo da última execução (caminhos e títulos dos vídeos)
+ultimo_registo.txt
+
+# Legendas descarregadas: conteúdo de terceiros, nunca vai para o repositório
+cache/
+*.srt
+LegendasPT_alternativas/
+LegendasPT_relatorio.txt
+
+# ffmpeg e ffprobe locais (pasta opcional ao lado do script)
+bin/
+
+# Cópias de versões anteriores
+_versao_*/
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,16 @@
+{
+  "modo_idioma": "ptpt_primeiro",
+  "exigencia": "normal",
+  "max_candidatas": 15,
+  "guardar_alternativas": true,
+  "repescar_ptpt": true,
+  "substituir": false,
+  "subpastas": true,
+  "sincronizar": true,
+  "usar_audio": true,
+  "opensubtitles_com_api_key": "",
+  "opensubtitles_com_user": "",
+  "opensubtitles_com_pass": "",
+  "subdl_api_key": "",
+  "ultimas_pastas": []
+}
